@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTelAxOXdCL29wdzFDVmNFTkZuMkF6K2NWS0dSOVVVSXB1aUZTcC9QTTg0a3NPMVlrdFlLL2wwQTJBNnBBcXd4U3pkNXRESmRPSmdUdGNNOUdhV1dJMlNjYWdZRmE2OXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjQ5NjY5CWZpbGU6U3RyaWtlJkJpbGwgT3JkZXIgVG90ZW1fMS4wLjI1X3g2NC1zZXR1cC5leGUKY0tZY3QrZnFqbVJZWGhGall2UmF6NjZBWklqM281RWVhb2tiUUxYbTZGUXRUZWxreDdPVC9MbFBneFBwUVN3M1k2RnErTTBZREtxVEhZQURJZ1NOQXc9PQo=",
-                                             "url":  "https://github.com/PaoloViero/strikeorder-totem-releases/releases/download/v1.0.25/StrikeBill-Order-Totem_1.0.25_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTelAxOXdCL29wdyt0SldKWDVJc2VwcExJNjIzTHpZQjlkcjh3dFI2T1AreUg4eWZuUEwwcFZPUC82cko1akRaeFpweWpwQlZJQkJodzMrNG9yRDRWQ3JsR0hvWlVxeHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzI3MTMzCWZpbGU6U3RyaWtlJkJpbGwgT3JkZXIgVG90ZW1fMS4wLjI2X3g2NC1zZXR1cC5leGUKTDZIMmkvLytLVk9WUDRPcnhObFFxckE1S1Y4NFRzclhEWFQ4dEcwY3dUeXUwQlAvWXFERWw4bWhsYWRDL3hwSmxRMGJ1Q2xGL29OVzI3d2JrcUU5Q1E9PQo=",
+                                             "url":  "https://github.com/PaoloViero/strikeorder-totem-releases/releases/download/v1.0.26/StrikeBill-Order-Totem_1.0.26_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-11-02T20:02:29Z",
-    "version":  "1.0.25",
-    "notes":  "Aggiornamento Strike Order / Bill Order Totem versione 1.0.25."
+    "pub_date":  "2026-11-10T16:21:32Z",
+    "version":  "1.0.26",
+    "notes":  "Aggiornamento Strike Order / Bill Order Totem versione 1.0.26."
 }
